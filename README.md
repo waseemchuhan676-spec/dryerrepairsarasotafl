@@ -15,7 +15,7 @@ This is a professional website for Dryer Repair Sarasota FL, specializing in ser
 - `sitemap.xml` - SEO sitemap
 - `robots.txt` - Search engine directives
 - `.htaccess` - Clean-URL rules for Apache/LiteSpeed hosts (cPanel, SiteGround, Hostinger)
-- `_redirects`, `netlify.toml`, `vercel.json` - Same rules for Netlify / Vercel / Cloudflare Pages
+- `vercel.json` - Redirect rules for the live Vercel host (single source of truth; the old `_redirects` duplicate was removed 2026-12-02). `netlify.toml` holds headers only; `.htaccess` holds clean-URL rules for Apache hosts and is ignored by Vercel.
 
 ## Setup Instructions
 
